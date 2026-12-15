@@ -1,0 +1,6 @@
+students={
+  "Name": "hari",
+  "Age": 19,
+  "Branch": "CSE"
+  }
+print(students)
