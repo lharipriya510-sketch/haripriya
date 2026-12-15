@@ -1,0 +1,2 @@
+Animals=["Cat","Dog"]
+  print(Animals[0])
